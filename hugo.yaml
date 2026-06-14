@@ -1,0 +1,39 @@
+baseURL: https://shimperpie.github.io/
+languageCode: zh-CN
+title: "Shimperpie's Blog"
+theme: PaperMod
+
+params:
+  profileMode:
+    enabled: true
+    title: "Hi, I'm Shimperpie 👋"
+    subtitle: "CS Student @ UofT · 记录学习与生活"
+    imageUrl: ""
+    imageTitle: ""
+
+  socialIcons:
+    - name: github
+      url: "https://github.com/shimperpie"
+
+  homeInfoParams:
+    Title: "Hi, I'm Shimperpie 👋"
+    Content: "多伦多大学CS大一新生。在这里记录我的学习笔记、项目和生活。"
+
+  showReadingTime: true
+  showToc: true
+  showCodeCopyButtons: true
+
+menu:
+  main:
+    - identifier: posts
+      name: 文章
+      url: /posts/
+      weight: 10
+    - identifier: tags
+      name: 标签
+      url: /tags/
+      weight: 20
+
+markup:
+  highlight:
+    style: monokai
