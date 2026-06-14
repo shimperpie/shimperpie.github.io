@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Shimperpie's Blog</title><link>https://shimperpie.github.io/</link><description>Recent content on Shimperpie's Blog</description><generator>Hugo</generator><language>zh-CN</language><lastBuildDate>Sun, 14 Jun 2026 21:00:00 +0800</lastBuildDate><atom:link href="https://shimperpie.github.io/index.xml" rel="self" type="application/rss+xml"/><item><title>About Me</title><link>https://shimperpie.github.io/about/</link><pubDate>Sun, 14 Jun 2026 21:00:00 +0800</pubDate><guid>https://shimperpie.github.io/about/</guid><description>&lt;h2 id="hi-im-shimperpie"&gt;Hi, I&amp;rsquo;m Shimperpie&lt;/h2&gt;
+&lt;p&gt;I&amp;rsquo;m a first-year Computer Science student at the &lt;strong&gt;University of Toronto&lt;/strong&gt;.&lt;/p&gt;
+&lt;h3 id="interests"&gt;Interests&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Cloud Computing &amp;amp; DevOps&lt;/li&gt;
+&lt;li&gt;Network Security&lt;/li&gt;
+&lt;li&gt;Open Source&lt;/li&gt;
+&lt;li&gt;Building practical tools&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="this-blog"&gt;This Blog&lt;/h3&gt;
+&lt;p&gt;A place to document my learning journey — notes from courses, side projects, and things I find interesting along the way.&lt;/p&gt;
+&lt;h3 id="contact"&gt;Contact&lt;/h3&gt;
+&lt;p&gt;Feel free to reach out via &lt;a href="https://github.com/shimperpie"&gt;GitHub&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>Hello World - 第一篇博文</title><link>https://shimperpie.github.io/posts/my-first-post/</link><pubDate>Sun, 14 Jun 2026 21:00:00 +0800</pubDate><guid>https://shimperpie.github.io/posts/my-first-post/</guid><description>博客的第一篇文章，简单介绍一下自己和这个网站。</description></item></channel></rss>
